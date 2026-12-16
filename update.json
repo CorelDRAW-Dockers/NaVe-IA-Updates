@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "product": "NaVe-IA",
+  "version": "1.0",
+  "build": 0,
+  "engine": "0.61.1",
+  "channel": "stable",
+  "enabled": false,
+  "mandatory": false,
+  "published_at": "",
+  "download_url": "",
+  "sha256": "",
+  "signature": "",
+  "size_bytes": 0,
+  "changelog": ""
+}
